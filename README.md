@@ -2,7 +2,7 @@
 My Personal Repository
 About me and this page.
 Name is Randall Bond, I am 30 years old, I have a fiance I've been with for going on 16 years, two children, one boy who is 11 years old; and one girl who is 9 years old. Associates Undergrad. with honors from DeVry University for Programming Essentials/Software Des. & Sol. Circa 2025 I wanted this for myself because Technology, mostly coding of any kind, has always been a love of mine, also to elevate my family's well-being as well as show my kids anything is possible as long as you put in hard work. 
-I was never big into tech slash hardware until the first Android 
+I was never big into tech slash hardware until the first android
 phones came out. And I fell in love with it, the user interface 
 the ability to unlock boot loaders or gain root access to the phone 
 has always intrigued me. But I have always just kind of fooled around 
