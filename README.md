@@ -1,23 +1,14 @@
 # Randall_Bond
 My Personal Repository
-🤗 Little bit about me, I'm 28 years old I have a fiance of 14 years. 
-We have been through everything together, we have two kiddos one 
-boy who is 9, and a girl who is 7. And one of those people 
-didn't decide to get their stuff together until later in life. But 
-I always knew that one day I would want to go into this industry. 
+About me and this page.
+Name is Randall Bond, I am 30 years old, I have a fiance I've been with for going on 16 years, two children, one boy who is 11 years old; and one girl who is 9 years old. Associates Undergrad. with honors from DeVry University for Programming Essentials/Software Des. & Sol. Circa 2025 I wanted this for myself because Technology, mostly coding of any kind, has always been a love of mine, also to elevate my family's well-being as well as show my kids anything is possible as long as you put in hard work. 
 I was never big into tech slash hardware until the first Android 
 phones came out. And I fell in love with it, the user interface 
 the ability to unlock boot loaders or gain root access to the phone 
 has always intrigued me. But I have always just kind of fooled around 
 with it as a hobby until February of 2022 when I took a leap of faith 
 and decided to apply for my FAFSA and go to school and I knew exactly 
-what I wanted to go for, Mobile Software Development. It's funny, I always 
-remembered growing up seeing the commercials for Devry University and back 
-then they more advertised it for more of the gaming industry I guess to make 
-it more appealing to people. (Even though that's not what made me want to go) 
-And that's what I thought of was that school, so I put it as my main school when 
-applying for my FAFSA and my secondary was my local community college 
-(YIKES (Glad I didn't go there)) I even hit a roadblock along the way when 
+what I wanted to go for, Mobile Software Development. I even hit a roadblock along the way when 
 trying to get in because apparently I was a victim of identity theft and 
 didn't even know it. I had an outstanding bill at a college in California 
 and I've never even been outside my state of Kentucky besides once or twice. 
@@ -30,7 +21,7 @@ January of 2025 when I achieve my undergraduate certificate for software develop
 and design. I am currently in one of my favorite classes right now, it is mobile software 
 development (Should say Android development because that's all we work with thank goodness) 
 But along my journey I have attended classes specifically dedicated to programming languages 
-like python, C#, C, C+, C++, Java, just to name a few. Before I get off here I'll 
+like python, C#, C, C+, C++, Java, Zsh, just to name a few. Before I get off here I'll 
 state a few of my hobbies or things I like to do for fun (Other than geek on Android phones ha ha) 
 I love spending time with my family, my fiance and I with our kids love to game together (Mostly Fortnite, 
 and a little bit of Dragon Ball: Sparking Zero here lately) And I'm a huge fan of rap music or hip hop 
@@ -38,3 +29,4 @@ my favorite artists are in the Strange Music label ran by rap artist Tech N9ne, 
 Some of my other favorite artists inside the label are King ISO, X-Raided, Joey Cool, outside of their label I 
 like Chris Webby and Ekoh. I hope I didn't overbear anyone with that information but that's as much as I can really 
 give you about me, everyone thrive and stay blessed, peace. 🫡
+Updated & Edited: 12-14-2026
